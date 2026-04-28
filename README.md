@@ -2,7 +2,7 @@
 
 A secured REST API built with Flask that manages book records and enriches them using an external country API.
 
-#Overview:
+Overview:
 
 This project demonstrates **service-to-service integration** by combining:
 
